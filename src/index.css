@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.hero-bg {
+  background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                    url('https://picsum.photos/id/1015/2000/1200');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Optional custom styles */
+@theme {
+  --color-primary: #166534;
+}
